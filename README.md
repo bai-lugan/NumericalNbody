@@ -18,3 +18,8 @@ Solar System simulations
 ![Snipaste_2023-08-12_14-17-05](https://github.com/AI-AAA/NumericalNbody/assets/125735084/be29954b-496e-4ff3-9ca2-56840987f9f9)
 ![Snipaste_2023-08-12_14-17-05](https://github.com/AI-AAA/NumericalNbody/assets/125735084/e66b334b-ea47-4c94-9c60-0a55969afb3f)
 
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under the [MITNC-1.0](LICENSE) (MIT + NO CLAUDE, `LicenseRef-MITNC-1.0`) License.
